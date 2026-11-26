@@ -1,0 +1,60 @@
+{
+  "catalog_matches": {
+    "Kepler_S0P0": {
+      "entries": 0,
+      "statuses": {}
+    },
+    "Kepler_S2P2": {
+      "entries": 3,
+      "statuses": {
+        "CANDIDATE": 2,
+        "CONFIRMED": 1
+      }
+    },
+    "Kepler_S3P3": {
+      "entries": 15,
+      "statuses": {
+        "CANDIDATE": 9,
+        "CONFIRMED": 6
+      }
+    },
+    "TESS_S0P0": {
+      "entries": 0,
+      "statuses": {}
+    },
+    "TESS_S2P2": {
+      "entries": 0,
+      "statuses": {}
+    },
+    "TESS_S3P3": {
+      "entries": 2,
+      "statuses": {
+        "PC": 2
+      }
+    }
+  },
+  "kepler": {
+    "archive_percent_ge_7_1": 0.0639878423099611,
+    "archive_targets": 200038,
+    "expected_mes_ge_7": 133,
+    "expected_mes_ge_7_1": 128,
+    "quality_sample": 9627,
+    "stellar_matches": 12168,
+    "three_transit_geometry_weighted_equivalents": 0.4509497467460949,
+    "three_transit_window_equivalents": 97.15110068748834
+  },
+  "roman": {
+    "lens_fraction": 0.0518101486961891,
+    "strict_mass_based_sensitivity_per_unit_occurrence": 0.256773419445599
+  },
+  "tess": {
+    "catalog_sun_twins": 371769,
+    "footprint_sun_twins": 365060,
+    "median_first_to_last_span_days": 1846.6777780001053,
+    "nominal_days": 137.0,
+    "nonzero_pdet_three": 22,
+    "three_transit_footprint_percent": 0.006026406618090177,
+    "three_transit_phase_equivalents": 0.9937499999999999,
+    "two_transit_nonzero_comparison": 27
+  }
+}

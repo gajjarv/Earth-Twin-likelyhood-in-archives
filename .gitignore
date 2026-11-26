@@ -1,0 +1,15 @@
+.venv/
+env/
+__pycache__/
+.DS_Store
+*.log
+results/
+data/pdm/
+data/tess_cdpp/
+tess/cdpp_all_sectors.parquet
+**/ladder_perstar.parquet
+kepler/completeness_grid.npz
+kepler/KeplerPORTs.py
+kepler/detectEffData_*
+kepler/DR25_DEModel_NoisyTargetList.txt
+roman/penny2019/*

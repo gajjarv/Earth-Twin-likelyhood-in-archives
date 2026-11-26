@@ -1,0 +1,3 @@
+data/berger2020_table*.tsv -diff -text
+*.parquet -diff -text
+*.pdf -diff -text

@@ -1,0 +1,12 @@
+cut,n_stars
+DR25 stellar table (all Kepler targets),200038
+has Berger+2020 Gaia-based parameters,186301
+Teff in 5622-5922 K,38479
+R* in 0.9-1.1 Rsun,12168
+"main sequence (logg >= 4.2, not RGB/clump)",12168
+Gaia RUWE < 1.2 (not an unresolved binary),11231
+"DR25 search ran, timeoutsumry == 1",10627
+CDPP and limb darkening available,10627
+dataspan >= 1000 d,9904
+dutycycle >= 0.6,9661
+not in DR25 noisy-target list,9627
